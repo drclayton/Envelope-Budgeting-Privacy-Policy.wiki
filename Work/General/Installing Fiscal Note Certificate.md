@@ -1,0 +1,9 @@
+- Locate the Fiscal Note Tracking Manager Certificate in LastPass 
+- Open it and download the FiscalNoteTracking.zip 
+- Extract the .pfx and open it 
+- Follow the Certificate Import Wizard 
+- Select "Local Machine" and click Next 
+- Enter the password which is stored in LastPass under Fiscal Note Tracking Manager Certificate and click Next
+- Select the "Place all certificates in the following store" option 
+- Click Browse and select the Trusted Publishers certificate store
+- Go to Manage Computer Certificates and verify the Fiscal Note Tracking certificate is now under Trusted Publishers Certificates
